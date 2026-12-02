@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-beta.8",
-  "notes": "필기 노트\n• 기존 보관함이 있으면 필기 노트의 복사 안내에서 Markdown으로 복사할 수 있습니다.\n• 원본은 유지되며 휴지통과 미저장 초안은 각각 별도 폴더에 복사합니다.\n• 중단됐으면 같은 폴더를 선택해 이어서 복사하세요.\n\n루틴과 위클리 노트\n• 루틴의 시작과 종료 시간을 원형 시간표에서 조절할 수 있습니다.\n• 위클리 노트에서 한 주의 기록과 선택한 루틴 달성률을 확인할 수 있습니다.",
-  "pub_date": "2026-11-23T09:53:43Z",
+  "version": "0.1.0-beta.9",
+  "notes": "새로운 기능\n\n- 외부 캘린더에서 내보낸 .ics 파일을 가져올 때 일정과 변경 사항을 미리 확인할 수 있습니다.\n- 일정 상세에서 해당 회차에 연결된 데일리 필기를 열 수 있습니다. 데일리의 항목 필터에서 완료 상태와 D-day로 기록을 찾을 수 있습니다.\n\n개선 사항\n\n- 필기 노트 탐색기에서 문서와 폴더를 드래그해 배치하고, 이동하거나 이름을 바꿀 때 연결된 링크를 갱신합니다.\n- 업데이트한 뒤 앱에서 새 버전의 변경 사항을 확인할 수 있습니다.\n\n기능 제공 범위\n\n- 메일과 위클리 노트는 구현 중이며 이번 공개 베타에서 비활성화합니다. 기존 메일 연결 정보와 위클리 기록은 보관합니다.\n- 달력의 주·월 보기와 데일리 노트는 계속 사용할 수 있습니다.",
+  "pub_date": "2026-12-02T06:05:21.375Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.8/Kalendar_0.1.0-beta.8_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOWhZanhkamsvekxsaWovanhNVTZRT2dxd2ZwbzZrdHhYS2FHWVVkSWw4RTJWdE9JbHJRai9BNGxOeHA2V0RMTnNDSmtXaUlXN0lyaTB4R3kyYis4T0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NDI2MDkxCWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS44X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuOAp4Q05ZaGpGNm0zNVR2S0RsaWprbjBKUkdWcXlFVlRscDU5eEdoVHppRlhWblNocVJXTERKVVNtdVdnQkRyYm9FbGdnRXZQbEMvQzVVb0dEb2tTcjBCQT09Cg=="
+      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.9/Kalendar_0.1.0-beta.9_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOWttSFpFblQ3S1k1NUJ4dC9aNlBSaEJMNjdhV0ZUQ1RVWHl1VzJjSjE3Mnh2RUNkM3U1UEpKRm8yRjhwdlZzcDltMGg4MlNBYjVxS1pZWVVwTExaclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkxNTIxCWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS45X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuOQpoZnlzRVNGRy9aa0lVUk9Fa0lSS2lvQlR3NHVZNCtJSlN0ZWI3UEpRV1ZmZlV3OTdPVlVETzFzVG8zT2J1WldBTDQ3WWtEendEWGtydmoyUmxOd09DUT09Cg=="
     }
   }
 }

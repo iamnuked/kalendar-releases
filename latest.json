@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-beta.9",
-  "notes": "새로운 기능\n\n- 외부 캘린더에서 내보낸 .ics 파일을 가져올 때 일정과 변경 사항을 미리 확인할 수 있습니다.\n- 일정 상세에서 해당 회차에 연결된 데일리 필기를 열 수 있습니다. 데일리의 항목 필터에서 완료 상태와 D-day로 기록을 찾을 수 있습니다.\n\n개선 사항\n\n- 필기 노트 탐색기에서 문서와 폴더를 드래그해 배치하고, 이동하거나 이름을 바꿀 때 연결된 링크를 갱신합니다.\n- 업데이트한 뒤 앱에서 새 버전의 변경 사항을 확인할 수 있습니다.\n\n기능 제공 범위\n\n- 메일과 위클리 노트는 구현 중이며 이번 공개 베타에서 비활성화합니다. 기존 메일 연결 정보와 위클리 기록은 보관합니다.\n- 달력의 주·월 보기와 데일리 노트는 계속 사용할 수 있습니다.",
-  "pub_date": "2026-12-02T06:05:21.375Z",
+  "version": "0.1.0-beta.10",
+  "notes": "- Finder에서 파일을 필기 노트 탐색기로 끌어오면 파일을 복사합니다. 노트 본문에 이미지를 놓으면 이미지가 본문에 삽입됩니다.\n- 설정 → 필기 노트 → 이미지 저장 위치에서 문서와 같은 폴더 또는 문서 폴더 안의 images를 선택할 수 있습니다.\n- 필기 노트 탐색기에서 이미지 파일을 선택하면 새 탭에서 미리 볼 수 있습니다. 이미 열린 이미지는 같은 탭으로 이동합니다.",
+  "pub_date": "2026-12-03T09:37:03.578Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.9/Kalendar_0.1.0-beta.9_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOWttSFpFblQ3S1k1NUJ4dC9aNlBSaEJMNjdhV0ZUQ1RVWHl1VzJjSjE3Mnh2RUNkM3U1UEpKRm8yRjhwdlZzcDltMGg4MlNBYjVxS1pZWVVwTExaclFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkxNTIxCWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS45X2FhcmNoNjQuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4wLWJldGEuOQpoZnlzRVNGRy9aa0lVUk9Fa0lSS2lvQlR3NHVZNCtJSlN0ZWI3UEpRV1ZmZlV3OTdPVlVETzFzVG8zT2J1WldBTDQ3WWtEendEWGtydmoyUmxOd09DUT09Cg=="
+      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.10/Kalendar_0.1.0-beta.10_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOWx5MjJNRW5QQ1p3WEhtRTVQbTBGVVlITHpURVEwclliaFlEWW5Xdy92cjR2akxFSUJ6Qk5Bbmova0ZzV1dXbXorbDFNUnhYWm5OOXI4RUVsREVpY3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwNjIzCWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS4xMF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMC1iZXRhLjEwCmdCdDZrdm9Sd0M2NzdmUnMwY1ByWFlKdEZlYjkvQUN2V05qUzVFWnRpamxyU3k0Zm5UVVNTSklwQXZIZi9adEJFMDJFQ29zVlFyOXNvV2djaWpSK0JRPT0K"
     }
   }
 }

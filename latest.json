@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-beta.10",
-  "notes": "- Finder에서 파일을 필기 노트 탐색기로 끌어오면 파일을 복사합니다. 노트 본문에 이미지를 놓으면 이미지가 본문에 삽입됩니다.\n- 설정 → 필기 노트 → 이미지 저장 위치에서 문서와 같은 폴더 또는 문서 폴더 안의 images를 선택할 수 있습니다.\n- 필기 노트 탐색기에서 이미지 파일을 선택하면 새 탭에서 미리 볼 수 있습니다. 이미 열린 이미지는 같은 탭으로 이동합니다.",
-  "pub_date": "2026-12-03T09:37:03.578Z",
+  "version": "0.1.0-beta.11",
+  "notes": "데일리 노트에서 다음 날 이어갈 구간을 직접 고를 수 있습니다. 일정은 기본으로 이어지며 지난 일정 제외 여부를 설정할 수 있습니다.\n데일리 노트에서 연결된 일정 제목을 고치면 달력에도 반영됩니다. 연결된 일정의 D-day 표시도 수정했습니다.\n필기 노트를 열면 바로 편집할 수 있고 설정에서 항목 이름과 설명을 정리했습니다.",
+  "pub_date": "2026-12-07T12:58:16.405Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.10/Kalendar_0.1.0-beta.10_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOWx5MjJNRW5QQ1p3WEhtRTVQbTBGVVlITHpURVEwclliaFlEWW5Xdy92cjR2akxFSUJ6Qk5Bbmova0ZzV1dXbXorbDFNUnhYWm5OOXI4RUVsREVpY3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwNjIzCWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS4xMF9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMC1iZXRhLjEwCmdCdDZrdm9Sd0M2NzdmUnMwY1ByWFlKdEZlYjkvQUN2V05qUzVFWnRpamxyU3k0Zm5UVVNTSklwQXZIZi9adEJFMDJFQ29zVlFyOXNvV2djaWpSK0JRPT0K"
+      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.11/Kalendar_0.1.0-beta.11_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOW1TNk9rVUo1ZXhLVzZacUV0YVU0cDVVYmxCazdnMzk2RGx0Q254QlFaNjV2QlhUK1o5QVlMZUFlc0pOZTFKQUN2QzVCV0pucFlzUXpEbVJsTkJWL1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ4Mjk2CWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS4xMV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMC1iZXRhLjExCnRYcnNuNkpqaHJHbkNuY3hFVHM4eitFNmZUTGlJcHJJVzNGak9XakNseWFkQ25mc2FNdWp4eVM3cUdCOTNSdTlxM2dxTkM2QktWeWszd3lSVXplckR3PT0K"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-beta.11",
-  "notes": "데일리 노트에서 다음 날 이어갈 구간을 직접 고를 수 있습니다. 일정은 기본으로 이어지며 지난 일정 제외 여부를 설정할 수 있습니다.\n데일리 노트에서 연결된 일정 제목을 고치면 달력에도 반영됩니다. 연결된 일정의 D-day 표시도 수정했습니다.\n필기 노트를 열면 바로 편집할 수 있고 설정에서 항목 이름과 설명을 정리했습니다.",
-  "pub_date": "2026-12-07T12:58:16.405Z",
+  "version": "0.1.0-beta.12",
+  "notes": "설정 → 일정 펫에서 투명 MOV 영상 펫을 가져오고 화면에 표시되는 크기를 조절할 수 있습니다.\n영상 펫에 작성한 메시지를 말풍선으로 표시할 수 있습니다.\n데일리 노트에서 일정을 다음 날로 이어갈 때 번호 목록과 하위 설명의 줄바꿈을 유지합니다.",
+  "pub_date": "2026-12-10T11:40:48.840Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.11/Kalendar_0.1.0-beta.11_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOW1TNk9rVUo1ZXhLVzZacUV0YVU0cDVVYmxCazdnMzk2RGx0Q254QlFaNjV2QlhUK1o5QVlMZUFlc0pOZTFKQUN2QzVCV0pucFlzUXpEbVJsTkJWL1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ4Mjk2CWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS4xMV9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMC1iZXRhLjExCnRYcnNuNkpqaHJHbkNuY3hFVHM4eitFNmZUTGlJcHJJVzNGak9XakNseWFkQ25mc2FNdWp4eVM3cUdCOTNSdTlxM2dxTkM2QktWeWszd3lSVXplckR3PT0K"
+      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.12/Kalendar_0.1.0-beta.12_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOXRDSDB5Z0p5U01PY1ZtcUY5VjFUcm9FU001WUExT283aWkzV2JFZXRjNUNlcm1lUUpCd0NnenpuVW1keURSdjJVSXBEV1ZwMDBLZzBYSmlXblIyM0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyODQ4CWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS4xMl9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMC1iZXRhLjEyCm14dGpxMHFhWFNndE45anhqZzFFeGFPNDhvOUFvdDNHT2plU0w4ckJyK3E5MWdsK1UzWGovYXJreWJiN3dZWmFqUzdCU29aNHJNczhyaVJWSTJNL0RRPT0K"
     }
   }
 }

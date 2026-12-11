@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0-beta.12",
-  "notes": "설정 → 일정 펫에서 투명 MOV 영상 펫을 가져오고 화면에 표시되는 크기를 조절할 수 있습니다.\n영상 펫에 작성한 메시지를 말풍선으로 표시할 수 있습니다.\n데일리 노트에서 일정을 다음 날로 이어갈 때 번호 목록과 하위 설명의 줄바꿈을 유지합니다.",
-  "pub_date": "2026-12-10T11:40:48.840Z",
+  "version": "0.1.0-beta.13",
+  "notes": "데일리 노트 설정에서 이전 내용을 가져올 구간을 고르고 새 노트에서 어떻게 보일지 미리 볼 수 있습니다.\n일정 펫을 목록에 등록한 뒤 표시 여부를 따로 설정하고, 필요 없는 펫은 목록에서 삭제할 수 있습니다.\n앱의 알림 설정에서 Kalendar의 macOS 알림 설정을 열 수 있습니다.\n일정 펫 설정에서 Dot 메시지를 직접 입력하는 메뉴는 이번 버전에서 빠졌습니다.",
+  "pub_date": "2026-12-11T16:11:44.297Z",
   "platforms": {
     "darwin-aarch64": {
-      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.12/Kalendar_0.1.0-beta.12_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOXRDSDB5Z0p5U01PY1ZtcUY5VjFUcm9FU001WUExT283aWkzV2JFZXRjNUNlcm1lUUpCd0NnenpuVW1keURSdjJVSXBEV1ZwMDBLZzBYSmlXblIyM0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAyODQ4CWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS4xMl9hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMC1iZXRhLjEyCm14dGpxMHFhWFNndE45anhqZzFFeGFPNDhvOUFvdDNHT2plU0w4ckJyK3E5MWdsK1UzWGovYXJreWJiN3dZWmFqUzdCU29aNHJNczhyaVJWSTJNL0RRPT0K"
+      "url": "https://github.com/iamnuked/kalendar-releases/releases/download/v0.1.0-beta.13/Kalendar_0.1.0-beta.13_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVROVJXUEJRY05pOW5ocjQ1TXBsL2NDRHlyTEk1aDl0SDlvZWxaSjFCR3NydU9Yd0ZrWVl6ZUlTL292K2t6MlVLcWlmT3JiZjc2S3YzRUh4NzZkVHhaTWdzVUc1MEp3NXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDA1NTA0CWZpbGU6S2FsZW5kYXJfMC4xLjAtYmV0YS4xM19hYXJjaDY0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMC1iZXRhLjEzCi9UaVhVVzdEdXA2aFZCV2FUZ0J1OGNvN0ZoVlNJMW1WK2d2Q29FNm5hY0R1MG9kUTUyVDB6Tk1waWtITHl4Y0IwSXQ3Wm9wMnc2cXVrNUY0SjR1ZENnPT0K"
     }
   }
 }
